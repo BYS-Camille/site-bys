@@ -1617,3 +1617,76 @@ h1, h2, h3, h4 { margin: 0; font-weight: 300; line-height: 1.15; }
   .tableau-simple th, .tableau-simple td { padding: 12px 8px; }
   .tableau-simple thead th { letter-spacing: .08em; font-size: .64rem; }
 }
+
+/* --------------------------------------------------------------------------
+   Formulaire de contact (contact.html)
+   -------------------------------------------------------------------------- */
+.contact__intro { max-width: 60ch; margin-bottom: 40px; }
+.formulaire__grille {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px 28px;
+}
+.champ { display: flex; flex-direction: column; gap: 8px; }
+.champ--large { grid-column: 1 / -1; }
+.champ label { font-size: .92rem; font-weight: 600; color: var(--ardoise); }
+.requis { color: var(--or-texte); }
+.champ input,
+.champ textarea {
+  width: 100%;
+  padding: 13px 16px;
+  border: 1px solid var(--nuit-10);
+  border-radius: var(--rayon);
+  background: #fff;
+  color: var(--nuit);
+  font: inherit;
+  font-size: 1rem;
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+.champ textarea { resize: vertical; min-height: 150px; }
+.champ input:focus,
+.champ textarea:focus {
+  outline: none;
+  border-color: var(--or);
+  box-shadow: 0 0 0 3px var(--or-doux);
+}
+.champ.est-invalide input,
+.champ.est-invalide textarea { border-color: #B3261E; }
+.champ__erreur { font-size: .85rem; color: #B3261E; }
+
+.champ-case {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  margin-top: 30px;
+  padding: 18px 20px;
+  background: var(--lin);
+  border-radius: var(--rayon);
+}
+.champ-case input {
+  flex: none;
+  width: 20px; height: 20px;
+  margin-top: 3px;
+  accent-color: var(--ardoise);
+}
+.champ-case label { font-size: .95rem; line-height: 1.6; }
+.champ-case small { display: inline-block; margin-top: 6px; color: var(--nuit-70); font-size: .85rem; }
+.champ-case a { color: var(--or-texte); }
+.champ-case.est-invalide { outline: 1px solid #B3261E; }
+
+.formulaire__note { margin: 14px 0 28px; font-size: .85rem; color: var(--nuit-70); }
+.formulaire .bouton[disabled] { opacity: .6; cursor: wait; }
+.formulaire__message { margin-top: 20px; font-size: .98rem; }
+.formulaire__message:empty { display: none; }
+.formulaire__message.est-ok {
+  padding: 16px 20px;
+  border-left: 3px solid var(--or);
+  background: var(--or-doux);
+  color: var(--ardoise);
+}
+.formulaire__message.est-erreur { color: #B3261E; }
+
+@media (max-width: 640px) {
+  .formulaire__grille { grid-template-columns: 1fr; }
+}
+.rdv__formulaire { margin-top: 10px; }

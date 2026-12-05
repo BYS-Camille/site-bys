@@ -162,6 +162,7 @@ rdv.innerHTML = `
       <span class="picto" aria-hidden="true">${icone.mail}</span>
       <span><small>E-mail</small><span>${CONTACT.email}</span></span>
     </a>
+    <a class="bouton rdv__formulaire" href="contact.html">Écrire un message</a>
     <p class="rdv__lieu">Saint-Brieuc · Côtes-d’Armor · Bretagne</p>
   </div>`;
 document.body.appendChild(rdv);
@@ -194,4 +195,82 @@ if ('IntersectionObserver' in window) {
   aReveler.forEach((el) => obs.observe(el));
 } else {
   aReveler.forEach((el) => el.classList.add('est-visible'));
+}
+
+/* ---------- Formulaire de contact (contact.html) ---------- */
+const formulaire = document.getElementById('formulaire-contact');
+if (formulaire) {
+  const message = formulaire.querySelector('.formulaire__message');
+  const bouton = formulaire.querySelector('button[type="submit"]');
+
+  const erreurs = {
+    valueMissing: 'Ce champ est obligatoire.',
+    typeMismatch: 'Adresse e-mail invalide.',
+    patternMismatch: 'Numéro de téléphone invalide.',
+  };
+
+  function verifierChamp(champ) {
+    const bloc = champ.closest('.champ, .champ-case');
+    if (!bloc) return true;
+    let texte = bloc.querySelector('.champ__erreur');
+    const valide = champ.checkValidity();
+    bloc.classList.toggle('est-invalide', !valide);
+    champ.setAttribute('aria-invalid', String(!valide));
+    if (valide) {
+      texte?.remove();
+      return true;
+    }
+    if (!texte) {
+      texte = document.createElement('span');
+      texte.className = 'champ__erreur';
+      texte.id = champ.id + '-erreur';
+      champ.setAttribute('aria-describedby', texte.id);
+      bloc.appendChild(texte);
+    }
+    const cle = Object.keys(erreurs).find((k) => champ.validity[k]);
+    texte.textContent = champ.type === 'checkbox'
+      ? 'Merci de cocher cette case pour que je puisse vous recontacter.'
+      : erreurs[cle] || 'Valeur invalide.';
+    return false;
+  }
+
+  formulaire.querySelectorAll('input, textarea').forEach((champ) => {
+    if (champ.name === 'site_web') return;
+    champ.addEventListener('blur', () => champ.value && verifierChamp(champ));
+    champ.addEventListener('change', () => verifierChamp(champ));
+  });
+
+  formulaire.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    message.className = 'formulaire__message';
+    message.textContent = '';
+
+    const champs = [...formulaire.querySelectorAll('[required]')];
+    const invalides = champs.filter((c) => !verifierChamp(c));
+    if (invalides.length) {
+      invalides[0].focus();
+      return;
+    }
+
+    const donnees = Object.fromEntries(new FormData(formulaire));
+    donnees.rgpd = formulaire.elements.rgpd.checked;
+
+    bouton.disabled = true;
+    try {
+      const reponse = await fetch(formulaire.action, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(donnees),
+      });
+      if (!reponse.ok) throw new Error('Envoi refusé');
+      formulaire.reset();
+      message.classList.add('est-ok');
+      message.textContent = 'Merci, votre demande est bien envoyée. Je vous recontacte très vite.';
+    } catch {
+      message.classList.add('est-erreur');
+      message.innerHTML = 'L’envoi n’a pas fonctionné. Merci de réessayer, ou de m’écrire directement à <a href="mailto:' + CONTACT.email + '">' + CONTACT.email + '</a>.';
+    } finally {
+      bouton.disabled = false;
+    }
+  });
 }

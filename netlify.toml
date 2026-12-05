@@ -1,0 +1,4 @@
+# Configuration Netlify du site BYS
+[build]
+  publish = "."
+  functions = "netlify/functions"
