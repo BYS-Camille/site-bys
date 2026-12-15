@@ -1690,3 +1690,39 @@ h1, h2, h3, h4 { margin: 0; font-weight: 300; line-height: 1.15; }
   .formulaire__grille { grid-template-columns: 1fr; }
 }
 .rdv__formulaire { margin-top: 10px; }
+
+/* ===================== Offres (décembre 2026) ===================== */
+.point-entree {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 32px;
+  margin: 0 0 32px;
+  padding: 22px 28px;
+  background: var(--lin);
+  border-left: 2px solid var(--or);
+}
+.point-entree .sous-titre { margin: 0; }
+.point-entree p { margin: 0; color: var(--ardoise); }
+.point-entree strong { font-weight: 600; }
+.point-entree .lien-fleche { margin-left: auto; }
+.comparatif--texte td { text-align: left; vertical-align: top; line-height: 1.55; }
+.comparatif--texte thead th:not(:first-child) { text-align: left; }
+.comparatif--texte .ligne-separee td,
+.comparatif--texte .ligne-prix td { vertical-align: middle; }
+.comparatif .citation-cellule { font-style: italic; color: var(--ardoise); }
+.prix--gauche { text-align: left; margin-top: 28px; }
+.prix--gauche strong { font-size: 2.2rem; }
+.prix--gauche em { color: var(--nuit-70); }
+.audit-bas { margin-top: 64px; }
+.audit-bas .forfait__note { background: var(--ivoire); }
+.prix--gauche small { color: var(--nuit-70); }
+.etapes-courtes strong b { font-weight: 600; }
+.forfait__corps .liste-losanges + p,
+.forfait__corps .liste-losanges + .sous-titre,
+.forfait__corps p + .sous-titre { margin-top: 28px; }
+/* Ligne des tarifs du comparatif : fond bleu nuit fixe, chiffres bien lisibles */
+.comparatif tbody tr.ligne-prix:hover td { background: var(--ardoise); }
+.comparatif .ligne-prix td { color: var(--ivoire); font-weight: 400; }
+/* Paragraphes mis en avant (page À propos) */
+.texte-or { font-weight: 600; color: var(--or-texte); }

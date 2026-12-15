@@ -9,9 +9,9 @@ Double-cliquer sur `index.html` : le site s'ouvre dans le navigateur, sans insta
 | Fichier | Contenu |
 |---|---|
 | `index.html` | Accueil : Vitrine, Le problème, La réponse, Deux métiers, Pourquoi BYS, Aperçu tarifaire |
-| `forfaits.html` | Forfaits : Ouverture, Comparatif, Détail, Toujours compris, Lire le prix, Conditions, Hors périmètre |
+| `forfaits.html` | Forfaits : Ouverture, En un coup d’œil, L’audit complet, Le détail, Lire le prix, Engagement, Hors périmètre |
 | `a-propos.html` | À propos : Portrait, Parcours, Vous vous reconnaissez ?, Ma méthode, Engagements, Citation, Saint-Brieuc |
-| `faq.html` | FAQ : 8 questions + « Une autre question ? » |
+| `faq.html` | FAQ : 10 questions + « Une autre question ? » |
 | `assets/css/style.css` | Couleurs, typographie et mise en page (palette de la charte en haut du fichier) |
 | `assets/js/main.js` | Fil d'Ariane, menu mobile, fenêtre « Prenons rendez-vous » (téléphone et e-mail en haut du fichier) |
 | `assets/img/` | Logos, monogramme, favicon — et vos futures photos |

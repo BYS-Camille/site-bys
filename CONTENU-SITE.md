@@ -1,23 +1,32 @@
-# Contenu du site BYS — collecte en cours
+# Contenu du site BYS
 
-> Fichier de travail : contenu fourni par Camille, onglet par onglet. Le site sera généré uniquement sur son feu vert.
+> Fichier de travail : tous les textes validés du site, page par page. Mis à jour en décembre 2026 avec le nouveau positionnement (conseil et pilotage) et les nouvelles offres (audit, puis Essentiel, Conseil ou Pilotage).
+>
+> Documents de référence : « BYS - Positionnement Promesse Personas - Dec 26 », « BYS - Forfaits Vitrine - V2 - Dec 26 », « BYS - Perimetre intervention - Dec 26 ».
 
 ## Décisions de structure
 
-- Plusieurs pages séparées : Accueil, Forfaits, À propos, FAQ.
+- Plusieurs pages séparées : Accueil, Forfaits, À propos, FAQ, Contact, Mentions légales, CGV.
 - Bandeau en haut sur chaque page : Accueil · Forfaits · À propos · FAQ + bouton « Prenons rendez-vous » (mis en avant).
-- Bouton « Prenons rendez-vous » → numéro de téléphone + adresse e-mail (à fournir).
+- Bouton « Prenons rendez-vous » → téléphone + e-mail + formulaire. Texte : « Un premier échange pour identifier ensemble ce qui vous pèse le plus. »
 - Sur chaque page : fil d'Ariane latéral qui suit les blocs au défilement.
-- Pas d'images : emplacements vides repérés, ajoutés plus tard par Camille.
-- Style : idée 1 (bleu ardoise, Avenir, accents or) + rigueur éditoriale de l'idée 2, dans le respect de la charte.
+- Style : bleu ardoise, Avenir, accents or, dans le respect de la charte.
+
+## Pied de page (toutes les pages)
+
+- Slogan sous le logo : « À vos côtés, pour vous permettre d'aller plus loin. »
+- Ligne du bas : « Conseil et pilotage · Hôtellerie-restauration »
 
 ---
 
 ## ONGLET ACCUEIL
 
 ### Bloc 1 — Vitrine
+- Image de fond : salle de restaurant, une consultante et un chef de dos (`assets/img/vitrine-salle.webp`)
 - Logo BYS
-- Slogan : « Votre métier, c'est de recevoir. Le mien, c'est de faciliter votre back-office »
+- Slogan : « À vos côtés pour vous permettre d'aller plus loin »
+- Boutons : « Découvrir les offres » (page Forfaits) · « En savoir plus »
+- Trois piliers : **Expert** 12 ans de terrain HORECA · **Discret** Des faits, pas des promesses · **Proche** Basée à Saint-Brieuc
 
 ### Bloc 2 — Le problème
 
@@ -26,7 +35,7 @@
 **Texte** :
 De longues semaines sur le terrain. Les mails s'accumulent, les relances attendent, les plannings se font le dimanche soir. L'administratif, le recrutement, les fournisseurs, les échéances URSSAF : autant de dossiers qui demandent du temps et une compétence dédiée.
 
-Pour un établissement de un à huit salariés, embaucher une assistante en interne est rarement amortissable.
+Le métier est tourné vers le client. Ce qui manque le plus souvent, c'est du temps et du recul pour diriger l'établissement.
 
 **Deux chiffres à afficher**
 
@@ -57,34 +66,35 @@ Le problème n'est donc pas seulement de « faire ses papiers ». Dans l'hôtell
 
 ### Bloc 3 — La réponse
 
-**Titre** : Du temps et de la clarté
+**Titre** : Reprendre la main sur votre établissement
 
 **Texte** :
-J'aide les dirigeants de l'hôtellerie-restauration à gagner du temps et de la clarté, grâce à une organisation externalisée sur mesure de tout ou partie de votre back-office.
+J'aide les dirigeants de l'hôtellerie-restauration à reprendre le contrôle de leur établissement : un administratif en ordre, des chiffres compris, des priorités claires et des actions mises en place.
 
-Ensemble, nous identifions ce qui vous pèse le plus. Vous me confiez les missions que vous aimez le moins. J'adapte mon organisation à votre établissement, à votre vision et à vos priorités.
+Ensemble, nous identifions ce qui pèse le plus. J'adapte l'accompagnement à votre établissement, à votre vision et à vos priorités. Vous décidez, je vous éclaire et je vous accompagne.
 
-Je ne vends pas des heures : je vous rends des dossiers à jour, des fournisseurs relancés, des réservations confirmées.
+Je ne vends pas des heures : je vous rends des dossiers à jour, des chiffres expliqués, un plan d'action et des décisions suivies.
 
-**Ce que je prends en charge**
+**Ce sur quoi je vous accompagne**
 
-| Domaine | Missions |
+| Domaine | Sujets |
 |---|---|
-| Administratif courant | Contrôle et classement des factures fournisseurs ; devis, factures et relances clients ; courrier et courriers au nom du dirigeant ; classement et archivage ; notes de frais et rapprochement bancaire ; transmission mensuelle des pièces à votre cabinet comptable. |
-| Réservations et relation client | Gestion des réservations (VEGA, TheFork) ; réponses aux avis et aux messages ; fichier clients, fidélisation et relances. |
-| Visibilité en ligne (socle) | Mise à jour de votre fiche Google Business Profile, de votre page Facebook et de votre compte Instagram : une publication par semaine, animation de la communauté, réponses aux avis et messages sous 48 h, informations pratiques à jour. |
-| Caisse, achats et stocks | Caisse, titres-restaurant, télécollectes et suivi des OTA ; commandes, mercuriale et négociation fournisseurs ; inventaires et valorisation ; suivi des pertes et de la casse. |
-| Plannings et préparation RH | Aide aux plannings et suivi des heures ; absences et congés ; préparation des éléments variables de paie ; contrats, déclaration préalable à l'embauche (DPAE) et formalités d'embauche. |
-| Indicateurs et suivi réglementaire | Extraction et lecture des indicateurs de vos logiciels (occupation, prix moyen, couverts, ticket moyen) ; organisation des relevés de température ; taxe de séjour via la plateforme de votre collectivité ; veille tarifaire et parité pour les hôtels. |
+| Administratif et process | Classement, échéances et circuits d'information ; factures, devis, relances et contrats ; procédures écrites et outils de suivi ; transmission mensuelle des pièces à votre cabinet comptable. |
+| Concept et positionnement | Une offre lisible et désirable ; clientèle et concurrence ; cohérence des prix et prix d'appel ; identité et aménagement de la salle. |
+| Ventes et visibilité | Tarifs, remplissage et vente directe ; plateformes de réservation ; relation client et réponses aux avis ; présence en ligne (socle). |
+| Achats et stocks | Fournisseurs et prix d'achat ; commandes et inventaires ; suivi des pertes ; fiches techniques (coûts et marges). |
+| Équipe | Organisation et plannings ; besoins et fiches de poste ; recrutement et intégration. |
+| Marges et finances | Coût matière et masse salariale ; EBE expliqué simplement ; trésorerie suivie ; tableau de bord. |
 
 ### Bloc 4 — Les deux métiers
 
 **Titre** : Deux métiers, deux approches.
 
-**Texte** : Un restaurant et un hôtel ne se gèrent pas de la même façon. Les formules sont identiques, les missions ne le sont pas.
+**Texte** : Un restaurant et un hôtel ne se gèrent pas de la même façon. Les offres sont les mêmes, les sujets ne le sont pas.
 
 Deux cadres :
 1. Restauration — Restaurants, brasseries, crêperies, bars, cafés, traiteurs.
+   - Coût matière, fiches techniques et marges
    - Relations et négociations avec les fournisseurs
    - Inventaires et suivi des stocks
    - Support documentaire pour l'hygiène (relevés de température, traçabilité, affichages obligatoires)
@@ -94,52 +104,51 @@ Deux cadres :
    - Mise à jour des tarifs et des disponibilités sur Booking et Expedia
    - Suivi des commissions OTA
    - Veille tarifaire de la concurrence
-   - Revenue management de base
+   - Revenue management et stratégie de remplissage, y compris hors saison
    - Coordination administrative du housekeeping
    - Séminaires et repas de groupe : devis, rooming list, facturation
 
 ### Bloc 5 — Pourquoi BYS
 
-**Titre** : Pourquoi BYS
+**Titre** : Ce qui rend l'accompagnement unique
 
 | Argument | Texte à afficher |
 |---|---|
 | Le terrain | Douze ans en hôtellerie-restauration. Les urgences, les coupures, les OTA, les inspections : ce n'est pas de la théorie. |
 | La formation | Master INSEEC Bordeaux, Tourisme Marketing & Hospitality Management. |
-| La proximité | Basée à Saint-Brieuc. Un déplacement sur site n'est jamais un événement exceptionnel. |
-| La continuité | Un abonnement, un interlocuteur, des procédures documentées. Pas une mission qui s'arrête. |
+| La proximité | Basée à Saint-Brieuc. Visites sur place dans un rayon de 1 h de trajet, au-delà au cas par cas. |
+| La présence | Un accompagnement sur le terrain, et non une plateforme que vous utilisez seul. Un interlocuteur qui connaît votre dossier. |
 
-**Ma méthode — version courte** (la version complète est sur la page À propos)
+**Ma méthode — Tout commence par un audit.**
 
-1. Identifier ce qui pèse réellement
-2. Remettre l'existant à plat
-3. Vous donner une vision précise de votre situation
-4. Travailler sur l'exploitation
+1. Vous rencontrer : votre parcours, votre vision, vos attentes
+2. Observer l'établissement, domaine par domaine
+3. Poser le diagnostic : points forts, difficultés, causes
+4. Restituer : priorités, plan d'action et offre recommandée
 
-[Lien : Découvrir ma méthode → page À propos]
+[Lien : Découvrir l'audit → page Forfaits, bloc L'audit complet]
 
 **Comment je travaille**
-- À distance, par écrit et avec vos outils en ligne, complété de visites ponctuelles sur demande.
-- Un échange de cadrage gratuit pour identifier vos besoins réels avant toute proposition.
-- Un forfait sur mesure, avec la liste de ce qui est pris en charge chaque mois.
+- Un audit sur le terrain pour comprendre votre situation et fixer les priorités.
+- Un accompagnement à distance, avec des visites sur place selon l'audit.
+- Une offre au résultat : vous voyez ce qui est traité et ce que vous recevez, jamais un nombre d'heures.
 
 Les relevés bancaires ne sont consultables qu'avec votre accord, en lecture seule.
 
 ### Bloc 6 — Aperçu tarifaire
 
-**Titre** : Cinq forfaits, des prix de départ affichés.
+**Titre** : Un audit, trois offres, des prix de départ affichés.
 
-Chaque forfait se vend au résultat : vous voyez ce qui est pris en charge chaque mois. Le tarif définitif est établi sur devis, à l'issue d'un échange de cadrage gratuit.
+Tout commence par un audit complet, qui fixe les priorités et recommande l'offre la plus adaptée. Le tarif définitif est établi sur devis, selon la taille de l'établissement, son nombre de salariés et son chiffre d'affaires.
 
-| Forfait | Pour qui | À partir de |
+| Offre | Texte | À partir de |
 |---|---|---|
-| Démarrage | Pour l'établissement qui démarre ou qui souhaite tester la délégation de son administratif. | 230 € HT / mois |
-| Essentiel | Pour l'établissement qui veut se libérer du quotidien administratif. | 450 € HT / mois |
-| Accueil & Visibilité | Pour l'hôtel ou le restaurant qui veut des réservations suivies et une présence en ligne maîtrisée. | 590 € HT / mois |
-| Gestion & Équipe | Pour le dirigeant qui veut alléger la gestion de son établissement et de son équipe, sans en perdre le contrôle. | 750 € HT / mois |
-| Back-office complet | Pour l'établissement qui confie l'ensemble de son back-office à un seul interlocuteur. | 1 900 € HT / mois |
+| Audit complet | Le point d'entrée : une vision claire de votre situation, des priorités classées et un plan d'action. | 1 200 € HT, forfait unique |
+| Essentiel | Un administratif à jour, des habitudes qui durent. | 550 € HT / mois |
+| Conseil | Approfondir ce qui compte le plus, puis le mettre en place. | 800 € HT / mois |
+| Pilotage | Garder le contrôle dans la durée. | 1 200 € HT / mois |
 
-Voir le détail des forfaits, la durée d'engagement et les conditions : page Forfaits (lien vers la page Forfaits).
+[Lien : Voir le détail des offres, l'audit, l'engagement et les conditions → page Forfaits] · [Bouton : Prenons rendez-vous]
 
 ---
 
@@ -147,190 +156,229 @@ Voir le détail des forfaits, la durée d'engagement et les conditions : page Fo
 
 ### Bloc 1 — Ouverture
 
-**Titre** : Des prix de départ affichés.
+**Titre** : Un audit, trois offres.
 
-**Texte** : Les montants sont en euros hors taxes. TVA non applicable, article 293 B du Code général des impôts.
+**Texte** : Votre savoir-faire, mon expertise, votre réussite.
 
-### Bloc 2 — Les cinq forfaits en un coup d'œil
+### Bloc 2 — Les offres en un coup d'œil
 
-| Domaine | Démarrage | Essentiel | Accueil & Visibilité | Gestion & Équipe | Back-office complet |
-|---|---|---|---|---|---|
-| Administratif courant | Socle | Oui | — | — | Oui |
-| Notes de frais et rapprochement bancaire | — | Rapprochement seul | — | Oui | Oui |
-| Réservations et relation client | — | — | Oui | — | Oui |
-| Visibilité en ligne (socle) | — | — | Oui | — | Oui |
-| Caisse, achats et stocks | — | — | Oui | Oui | Oui |
-| Plannings et préparation RH | — | — | — | Oui | Oui |
-| Indicateurs et suivi réglementaire | — | — | — | — | Oui |
-| Engagement minimum | 3 mois | 3 mois | 6 mois | 6 mois | 6 mois |
-| Préavis de résiliation | 30 jours | 30 jours | 60 jours | 60 jours | 90 jours |
-| À partir de (HT / mois) | 230 € | 450 € | 590 € | 750 € | 1 900 € |
+Tout commence par un audit complet. Il permet de comprendre la situation de votre établissement, de fixer les priorités et de recommander l'offre la plus adaptée. Vous choisissez ensuite votre offre : Essentiel, Conseil ou Pilotage.
 
-### Bloc 3 — Le détail de chaque forfait
+Chaque offre se vend au résultat : vous voyez ce qui est traité et ce que vous recevez, jamais un nombre d'heures.
 
-#### Démarrage
-À partir de 230 € HT / mois · Engagement : 3 mois · Préavis : 30 jours
-*Un premier pas pour déléguer, sans se compliquer la vie.*
-Pour l'établissement qui démarre ou qui souhaite tester la délégation de son administratif.
-Exemple de ce que BYS peut prendre en charge :
-- Contrôle et classement des factures fournisseurs
-- Devis, factures et relances clients
-- Classement et archivage
-- Transmission mensuelle à votre cabinet comptable
+**Point d'entrée** : Audit complet : à partir de 1 200 € HT, forfait unique, facturé à part des offres. [Lien : Le détail de l'audit]
+
+| Repère | Essentiel | Conseil | Pilotage |
+|---|---|---|---|
+| Votre question | « Comment je remets mon administratif à jour, et comment je le garde ? » | « Quel point je traite en priorité pour faire progresser mon établissement ? » | « Comment je garde le contrôle dans la durée ? » |
+| Périmètre | Remise à plat, mise à jour globale, accompagnement administratif | 1 à 2 points parmi 4, selon les priorités de l'audit | Suivi régulier des indicateurs |
+| Finalité | Un administratif à jour et des habitudes qui durent | Comprendre ses chiffres, mettre en place des process et des actions | Décider à partir de chiffres fiables |
+| Prérequis | Aucun | Aucun | Administratif à jour (sinon, remise à plat avant démarrage) |
+| Livrables | État des lieux, tableaux de suivi, règles de classement, point mensuel, bilan | Chiffres expliqués, plan d'action, procédures écrites, points d'étape, bilan | Tableau de bord, rendez-vous de suivi, relevé des décisions et des actions |
+| Visites sur place | Selon l'audit | Selon l'audit | Selon l'audit |
+| Engagement minimum | 3 mois | 3 mois pour 1 point | 6 mois |
+| À partir de (HT / mois) | 550 € | 800 € | 1 200 € |
+
+Consigne : dernière ligne sur fond bleu nuit, y compris au survol ; tarifs en ivoire pour rester lisibles.
+
+### Bloc 3 — L'audit complet
+
+**Titre** : L'audit complet — à partir de 1 200 € HT, forfait unique
+
+À l'issue de l'audit, vous repartez avec une vision claire de votre situation, des priorités classées et un plan d'action. Vous restez libre de choisir votre offre. Le prix s'adapte à la taille de l'établissement et à son nombre de salariés.
+
+**Le déroulé**
+1. **Le dirigeant** : votre parcours, votre vision, votre relation à l'équipe, aux clients et aux chiffres, vos attentes
+2. **L'établissement** : observation sur place et analyse, domaine par domaine
+3. **Le diagnostic** : points forts, difficultés et causes probables
+4. **La restitution** : priorités, plan d'action et offre recommandée
+
+**Les domaines examinés**
+
+| Domaine | Ce qui est examiné |
+|---|---|
+| Le dirigeant | Vision, posture, management, répartition de son temps |
+| Concept et positionnement | Offre, identité, clientèle, concurrence, cohérence des prix, aménagement de la salle |
+| Administratif et process | Classement, échéances, circuits d'information, procédures écrites, outils |
+| Achats et stocks | Fournisseurs, prix d'achat, commandes, inventaires, pertes, fiches techniques |
+| Équipe | Organisation, plannings, besoins, recrutement, intégration, formation |
+| Ventes et visibilité | Tarifs, remplissage, plateformes de réservation, relation client, avis, présence en ligne |
+| Marges et finances | Coût matière, masse salariale, EBE, trésorerie, suivi financier |
+
+**Ce que vous recevez**
+- Une synthèse claire de la situation, compréhensible sans connaissances comptables
+- Les priorités, classées selon leur gravité, leur urgence et la capacité à agir
+- Un plan d'action : qui fait quoi, et dans quel ordre
+- L'offre recommandée, avec le rythme des visites sur place
+
+Note : Une visite sur place est incluse dans un rayon de 1 h de trajet autour de Saint-Brieuc. Au-delà, les conditions se définissent au cas par cas. L'audit n'est ni un audit comptable, ni un audit juridique, ni un audit d'hygiène ou de sécurité.
+
+### Bloc 4 — Le détail de chaque offre
 
 #### Essentiel
-À partir de 450 € HT / mois · Engagement : 3 mois · Préavis : 30 jours
-*L'administratif courant, réglé chaque semaine.*
-Pour l'établissement qui veut se libérer du quotidien administratif.
-Exemple de ce que BYS peut prendre en charge :
-- Contrôle et classement des factures fournisseurs
-- Devis, factures et relances clients
-- Courrier et courriers au nom du dirigeant
-- Classement et archivage
-- Rapprochement bancaire
-- Transmission mensuelle à votre cabinet comptable
+À partir de 550 € HT / mois · Engagement : 3 mois · Visites : selon l'audit
+*« Un administratif à jour, des habitudes qui durent. »*
+Pour le dirigeant dont l'administratif déborde : papiers en retard, factures et relances en attente, aucune vision claire de sa situation.
 
-#### Accueil & Visibilité
-À partir de 590 € HT / mois · Engagement : 6 mois · Préavis : 60 jours
-*Vos clients bien accueillis, votre établissement bien vu.*
-Pour l'hôtel ou le restaurant qui veut des réservations suivies et une présence en ligne maîtrisée.
-Exemple de ce que BYS peut prendre en charge :
-- Gestion des réservations (VEGA, TheFork)
-- Caisse, titres-restaurant et télécollectes
-- Réponses aux avis et aux messages sous 48 h
-- Fichier clients, fidélisation et relances
-- Profils à jour : Google Business, Facebook, Instagram
+Une remise à plat, puis un accompagnement :
+- **Remise à plat** : récupération, tri et classement des documents, courrier et factures en retard, rapprochement bancaire (accès en lecture seule)
+- **Mise à jour globale** : factures fournisseurs, devis et relances clients, contrats et échéances
+- Tableaux de suivi et règles de classement signés BYS
+- **Accompagnement** : BYS guide, contrôle, puis transmet. Point mensuel avec vous, transmission mensuelle au cabinet comptable
 
-Note : Socle de visibilité : ce forfait ne comprend ni création de photos ou vidéos, ni publicité payante, ni community management avancé. Si vous souhaitez aller plus loin, BYS vous oriente vers un community manager.
+Livrables proposés : État des lieux, tableaux de suivi, règles de classement, point mensuel, bilan de fin d'accompagnement.
 
-#### Gestion & Équipe
-À partir de 750 € HT / mois · Engagement : 6 mois · Préavis : 60 jours
-*Caisse, achats, aide aux plannings : le quotidien sous contrôle.*
-Pour le dirigeant qui veut alléger la gestion de son établissement et de son équipe, sans en perdre le contrôle.
-Exemple de ce que BYS peut prendre en charge :
-- Caisse, titres-restaurant, OTA et télécollectes
-- Notes de frais et rapprochement bancaire
-- Commandes, mercuriale et négociation fournisseurs
-- Inventaires et valorisation
-- Aide aux plannings et suivi des heures
-- Absences, congés et éléments variables de paie
-- Contrats, DPAE et formalités d'embauche
+Note : Le prix de départ correspond à un administratif peu en retard. Selon le volume à remettre à plat, le devis est ajusté. Les écritures, les déclarations et les comptes annuels restent confiés à votre expert-comptable.
 
-Note : Les bulletins de paie restent établis par votre cabinet de paie : BYS prépare et transmet les éléments.
+#### Conseil
+À partir de 800 € HT / mois · Engagement : 3 mois (1 point) · Visites : selon l'audit
+*« Approfondir ce qui compte le plus, puis le mettre en place. »*
+Pour le dirigeant qui veut agir sur un ou deux points clés de son établissement.
 
-#### Back-office complet
-À partir de 1 900 € HT / mois · Engagement : 6 mois · Préavis : 90 jours
-*Le back-office de l'hôtelier et du restaurateur, de bout en bout.*
-Pour l'établissement qui confie l'ensemble de son back-office à un seul interlocuteur.
-Exemple de ce que BYS peut prendre en charge :
-- Tout le contenu des forfaits Essentiel, Accueil & Visibilité et Gestion & Équipe
-- Extraction et analyse des indicateurs d'activité de vos logiciels
-- Traçabilité des températures
-- Taxe de séjour via la plateforme de la collectivité
-- Veille tarifaire et parité (hôtels)
+1 à 2 points, dans l'ordre de priorité de l'audit :
+- **Offre lisible et désirable** : clientèle, positionnement, offre, prix d'appel
+- **Visibilité et remplissage** : présence en ligne, vente directe, plateformes, stratégie de remplissage
+- **Recrutement et équipe** : besoins, fiches de poste, annonce, aide aux entretiens, intégration
+- **Rentabilité** : coût matière, marges, EBE, trésorerie
+
+Dans tous les cas : les chiffres expliqués simplement, des process mis en place, un plan d'actions et des points d'étape.
+
+Livrables proposés : Chiffres expliqués, plan d'action, procédures écrites et outils liés aux points traités, points d'étape, bilan.
+
+Note : Prix de départ pour 1 point. Avec 2 points, la durée passe à 5 ou 6 mois, sur devis. **Visibilité** : socle de départ, sans création de photos ou de vidéos ni référencement (SEO). Les campagnes de publicité payante sont possibles avec votre accord, le budget publicitaire restant à votre charge. Le community management avancé est confié à un prestataire partenaire. **Recrutement** : vous choisissez le candidat et décidez de l'embauche.
+
+#### Pilotage
+À partir de 1 200 € HT / mois · Engagement : 6 mois · Visites : selon l'audit
+*« Garder le contrôle dans la durée. »*
+Pour le dirigeant dont l'administratif est à jour et qui veut décider régulièrement à partir de chiffres fiables.
+
+Nous suivons les indicateurs et ajustons les actions :
+- Trésorerie suivie chaque semaine : encaissements et décaissements à venir
+- EBE suivi chaque mois et expliqué simplement
+- Activité : chiffre d'affaires, fréquentation, ticket moyen
+- Coût matière, marge et masse salariale, en cohérence avec l'activité
+- Rendez-vous de suivi et relevé des décisions et des actions
+
+Livrables proposés : Tableau de bord, rendez-vous de suivi, relevé des décisions et des actions.
+
+Note : **Prérequis** : un administratif à jour. Sinon, BYS réalise d'abord une remise à plat (à partir de 900 € HT, selon le volume) et le Pilotage démarre ensuite. Vous décidez, BYS recommande. Les comptes annuels, l'analyse financière certifiée et les déclarations restent confiés à votre expert-comptable.
 
 [Bouton : Prenons rendez-vous]
-
-### Bloc 4 — Ce que l'abonnement comprend toujours
-- Un interlocuteur qui connaît votre dossier
-- Un audit initial du back-office à la mise en service
-- Un point de suivi mensuel
-- La veille des échéances réglementaires du secteur
-- Les outils de travail — Drive partagé, tableaux de suivi — mis en place et maintenus par BYS
 
 ### Bloc 5 — Comment lire le prix
 (Consigne : paragraphe mis en évidence dans un encadré.)
 
-L'abonnement n'est pas un forfait d'heures à consommer. Ce qui est vendu est un résultat — un dossier comptable prêt le 5 du mois, des plannings conformes, des relances à jour — et non un temps passé. La disponibilité, la veille et la continuité du suivi ne se décomptent pas.
+Je ne vends pas des heures. Ce qui est vendu est un résultat — des dossiers à jour, des chiffres expliqués, un plan d'action et des décisions suivies — et non un temps passé. Le prix de départ s'adapte ensuite à la taille de l'établissement, à son nombre de salariés et à son chiffre d'affaires.
 
-### Bloc 6 — Conditions (uniquement sur cette page)
+### Bloc 6 — Engagement et conditions
 
-**Tarif**
-Tarif de départ indicatif, hors taxes, par mois. Le tarif définitif est établi sur devis, à l'issue d'un échange de cadrage gratuit, au cours duquel nous identifions ensemble vos besoins réels.
+**Tarifs**
+Tarifs de départ indicatifs, hors taxes. Le tarif définitif est établi sur devis, à l'issue de l'audit, selon les priorités retenues, la taille de l'établissement, son nombre de salariés et son chiffre d'affaires. L'audit et les accompagnements en dépendent.
 
-**Durée d'engagement et résiliation**
-Chaque forfait est conclu pour une durée minimum. Plus le forfait couvre de missions, plus l'engagement et le préavis sont longs : l'organisation du travail et le temps réservé pour le client sont plus importants.
+TVA non applicable, article 293 B du Code général des impôts.
 
-| Forfait | Engagement minimum | Préavis de résiliation |
+**Engagement**
+Chaque offre est conclue pour une durée minimum. L'audit complet est un forfait unique, sans engagement. Les conditions de résiliation figurent dans le devis, puis dans le contrat.
+
+| Offre | Engagement minimum | Facturation minimale engagée (HT) |
 |---|---|---|
-| Démarrage | 3 mois | 30 jours |
-| Essentiel | 3 mois | 30 jours |
-| Accueil & Visibilité | 6 mois | 60 jours |
-| Gestion & Équipe | 6 mois | 60 jours |
-| Back-office complet | 6 mois | 90 jours |
+| Audit complet | Aucun | 1 200 € |
+| Remise à plat (si nécessaire) | Aucun | à partir de 900 € |
+| Essentiel | 3 mois | 1 650 € |
+| Conseil (1 point) | 3 mois | 2 400 € |
+| Conseil (2 points) | 5 à 6 mois | Sur devis |
+| Pilotage | 6 mois | 7 200 € |
 
-**Matériel d'archivage**
-L'achat du matériel nécessaire à l'archivage et au classement de vos dossiers est à votre charge. Ce matériel reste votre propriété. Le temps passé à récupérer, scanner, trier et classer vos documents est, lui, inclus dans votre formule.
+Facturation minimale engagée = tarif de départ × durée d'engagement. Le tarif définitif est établi sur devis : ce montant évolue avec lui.
+
+**Résultats**
+BYS accompagne et recommande, vous décidez. Les résultats dépendent aussi des décisions prises et de votre implication : aucun niveau de marge, de remplissage ni de croissance n'est garanti.
 
 **Déplacements**
-Le travail se fait à distance ; des visites sur site ponctuelles sont possibles sur demande, pour tous les forfaits. Frais de déplacement au-delà de 30 km de Saint-Brieuc.
+L'audit se fait sur le terrain, l'accompagnement à distance, avec des visites sur place selon l'audit. Les visites sont incluses dans un rayon de 1 h de trajet autour de Saint-Brieuc ; au-delà, les conditions se définissent au cas par cas.
 
-### Bloc 7 — Ce que BYS ne fait pas
+**Matériel d'archivage**
+L'achat du matériel nécessaire à l'archivage et au classement de vos dossiers est à votre charge. Ce matériel reste votre propriété. Le temps passé à récupérer, trier et classer vos documents est, lui, compris dans l'offre.
 
-Chacun son métier : je vous oriente vers le bon professionnel. Pour que ma prestation reste claire et sûre pour vous, certaines missions sont hors de mon périmètre.
+### Bloc 7 — Ce qui reste confié à d'autres professionnels
+
+Chacun son métier : je vous oriente vers le bon interlocuteur. Pour que mon accompagnement reste clair et sûr pour vous, certaines missions sont hors de mon périmètre.
 
 | Ce que je ne fais pas | Vers qui je vous oriente |
 |---|---|
-| Comptes annuels et bilan | Votre expert-comptable |
-| Édition des bulletins de paie | Votre cabinet de paie ou votre expert-comptable |
+| Comptes annuels, déclarations et analyse financière certifiée | Votre expert-comptable |
+| Bulletins de paie | Votre cabinet de paie |
 | Conseil juridique | Un avocat |
+| Formation hygiène obligatoire | Un organisme agréé |
 | Création de photos et de vidéos | Un photographe ou un vidéaste |
-| Publicité payante et community management avancé | Un community manager ou une agence |
+| Community management avancé | Un prestataire partenaire |
 
-Les experts-comptables ne sont pas des concurrents : ce sont des partenaires. Je prépare leurs pièces, ils tiennent votre comptabilité.
+Les experts-comptables ne sont pas des concurrents : ce sont des partenaires. Je prépare leurs pièces et j'explique les chiffres, ils tiennent votre comptabilité.
 
 ---
 
 ## ONGLET À PROPOS
 
 ### Bloc 1 — Portrait
-Consigne : emplacement réservé au portrait [portrait à fournir]. Tant qu'il n'existe pas, afficher un bloc avec le monogramme BYS. Aucune image générique de banque d'images.
 
-### Bloc 2 — Texte principal
+**Titre** (à côté de la photo) : Experte de votre métier, Partenaire de votre réussite.
 
-**Titre** : Une assistante qui a déjà porté le plateau
+Photo : portrait de Camille (`assets/img/portrait-camille.webp`), légende « Camille · BYS – By Your Side ».
 
-**Texte** :
-Je m'appelle Camille. Pendant douze ans, j'ai travaillé dans l'hôtellerie-restauration. Les services qui débordent, les annulations de dernière minute, les fournisseurs qui livrent la moitié de la commande, l'inspection qui tombe un mardi matin, le client mystère au moment du paiement : je ne les ai pas lus dans un manuel.
+### Bloc 2 — Mon parcours
 
-J'y ai ajouté un Master en Tourisme Marketing & Hospitality Management à l'INSEEC Bordeaux, et plusieurs années d'assistanat de direction. Ce qui me permet aujourd'hui de faire les deux : comprendre ce qui se passe en salle et tenir un dossier administratif propre.
+Repères : **12 ans** en hôtellerie-restauration · **Master INSEEC** Bordeaux · Hospitality Management · **Saint-Brieuc** Côtes-d'Armor · Bretagne
 
-BYS est né de ce constat simple : j'ai vu trop d'hôteliers et de restaurateurs absorbés par leur service et rattrapés, le soir, par leur administratif. Les indépendants du secteur n'ont ni le temps de gérer leur back-office, ni les moyens d'embaucher quelqu'un pour le faire. Entre les deux, il manquait une solution.
+**Texte** (consigne : premier et dernier paragraphes en gras, couleur or) :
 
-**Vous vous reconnaissez ?**
+**Douze années d'expérience. Des établissements aux modèles économiques différents. Une connaissance approfondie de l'hôtellerie-restauration.**
 
-**Vous êtes restaurateur.** Vous êtes en cuisine ou en salle midi et soir, six jours sur sept, parfois plus. L'administratif se fait le soir, sur un coin de table : factures et relances fournisseurs, plannings et suivi des heures de l'équipe, avis Google laissés sans réponse. Vous attendez quelqu'un qui comprend un coup de feu sans que vous ayez à l'expliquer, et des dossiers à jour sans avoir à relancer.
+Des groupes reconnus comme Brit Hotel, Del Arte, l'UCPA ou les Casinos Partouche, aux établissements indépendants : restaurants ouvriers, bars de nuit, hôtel trois étoiles aux Deux Alpes, restauration balnéaire ou encore deux saisons au Domaine des Ormes.
 
-**Vous êtes hôtelier.** Réception, ménage, petits-déjeuners : vous comblez tous les trous, avec un pic d'activité en saison. Vous avez peu de temps pour la gestion : plateformes de réservation à mettre à jour, demandes de groupes et devis événements, éléments à préparer pour votre expert-comptable. Vous attendez une vision claire de votre trésorerie et de votre remplissage, et une partenaire fiable qui suit le rythme de la saison.
+Cette diversité d'expériences m'a permis de comprendre les enjeux du secteur dans toute leur complexité : rentabilité, organisation, management, expérience client et développement commercial.
 
-*Votre métier est tourné vers le client. Mon rôle : que votre back-office cesse de grignoter vos soirées.*
+Titulaire d'un Master en Tourisme Marketing & Hospitality Management à l'INSEEC Bordeaux, j'associe cette expertise opérationnelle à une vision stratégique de l'entreprise.
 
-### Bloc 2 bis — Ma méthode (version complète, déplacée depuis l'Accueil)
+Ma conviction est simple : un établissement ne se développe pas uniquement grâce à la qualité de son service, mais aussi grâce à la pertinence des décisions de son dirigeant.
 
-**Titre** : Ma méthode — Partir de ce qui vous pèse réellement.
+C'est avec cette ambition que j'ai créé BYS : accompagner les professionnels de l'hôtellerie-restauration dans l'analyse de leur activité, l'optimisation de leur performance et la construction d'un développement durable et rentable.
 
-Étape 1 — Identifier ce qui pèse réellement. Je commence par vous rencontrer et comprendre votre situation. Qu'est-ce qui s'accumule : le courrier, les mails, les factures, les demandes de clients ou de groupes ? Vos dépenses et recettes sont-elles rapprochées de vos remises en banque et de vos tickets de carte bancaire ? L'objectif est de partir de ce qui vous pose réellement problème.
+**Mon rôle : vous apporter un regard extérieur, éclairer vos décisions et vous accompagner dans leur mise en œuvre.**
 
-Étape 2 — Remettre l'existant à plat. Je récupère les documents qui traînent et, avec votre accord, je peux disposer d'un accès uniquement visuel à vos relevés bancaires. Je scanne, je trie et je classe. Je rapproche les informations disponibles et je mets en place les tableaux de suivi nécessaires.
+### Bloc 3 — Vous vous reconnaissez ?
 
-Étape 3 — Vous donner une vision précise de votre situation. Une fois les informations remises en ordre, je vous présente un point précis. Plus de pile de documents ni d'informations dispersées : vous savez où vous en êtes.
+**Vous êtes restaurateur.** Vous êtes en cuisine ou en salle midi et soir, six jours sur sept, parfois plus. L'administratif se fait le dimanche soir, sur un coin de table : factures et relances fournisseurs, plannings et heures de l'équipe, avis Google laissés sans réponse, et une marge que vous ne savez pas vraiment expliquer. Vous attendez quelqu'un qui comprend un coup de feu sans que vous ayez à l'expliquer, des dossiers à jour, et savoir quoi corriger en premier.
 
-Étape 4 — Travailler sur l'exploitation. Sur cette base remise à plat, nous déterminons ensemble les sujets à approfondir selon votre établissement : suivi des contrats, process, bonnes pratiques pour préserver la marge, yield management, suivi des OTA.
+**Vous êtes hôtelier.** Réception, ménage, petits-déjeuners : vous comblez tous les trous, avec un pic d'activité en saison. Ce qui vous pèse : la dépendance aux plateformes de réservation, le remplissage hors saison, les demandes de groupes, une trésorerie peu lisible. Vous attendez une vision claire de votre trésorerie et de votre remplissage, et une partenaire qui suit le rythme de la saison.
 
-### Bloc 3 — Ce à quoi je m'engage
+*Votre métier est tourné vers le client, et il vous manque du temps et du recul pour diriger. Mon rôle : être à vos côtés pour vous permettre d'aller plus loin.*
+
+### Bloc 4 — Ma méthode
+
+**Titre** : Tout commence par un audit.
+
+Étape 1 — Vous rencontrer. Tout commence par vous : votre parcours, votre vision, votre relation à l'équipe, aux clients et aux chiffres, vos attentes. L'objectif est de partir de ce qui vous pose réellement problème.
+
+Étape 2 — Observer l'établissement. Sur place, j'observe et j'analyse domaine par domaine : concept et positionnement, administratif et process, achats et stocks, équipe, ventes et visibilité, marges et finances.
+
+Étape 3 — Poser le diagnostic. Je fais ressortir les points forts, les difficultés et leurs causes probables. Je vous restitue une synthèse claire, compréhensible sans connaissances comptables, des priorités classées et un plan d'action.
+
+Étape 4 — Vous accompagner. Vous choisissez ensuite votre offre : Essentiel pour remettre l'administratif à jour, Conseil pour approfondir un ou deux points clés, Pilotage pour garder le contrôle dans la durée. Vous décidez, je vous éclaire et je vous accompagne.
+
+### Bloc 5 — Ce à quoi je m'engage
 - **Un interlocuteur unique.** Vous ne réexpliquez jamais votre dossier.
 - **Des délais tenus.** Les échéances réglementaires ne se rattrapent pas.
 - **De la clarté sur le périmètre.** Ce que je ne sais pas faire, je le dis et je vous oriente.
 - **De la discrétion.** Vos chiffres, vos difficultés et vos projets ne sortent pas de ce cadre.
 
-### Bloc 4 — Citation de clôture
+### Bloc 6 — Citation de clôture
 « La confiance ne se demande pas. Elle se mérite, un détail après l'autre. »
 
-### Bloc 5 — Ancrage local
+### Bloc 7 — Ancrage local
 
 **Titre** : Basée à Saint-Brieuc, Côtes-d'Armor, Bretagne
 
-**Texte** : Le travail se fait à distance, mais je ne suis pas à l'autre bout de la France. Un déplacement sur site est toujours possible.
+**Texte** : L'audit se fait sur le terrain, l'accompagnement à distance, avec des visites sur place dans un rayon de 1 h de trajet autour de Saint-Brieuc. Au-delà, nous en parlons au cas par cas.
 
 ---
 
@@ -338,42 +386,62 @@ BYS est né de ce constat simple : j'ai vu trop d'hôteliers et de restaurateurs
 
 ### Questions fréquentes
 
-**Combien ça coûte ?**
-Mes forfaits démarrent à 230 € HT par mois. Le tarif définitif est établi sur devis, après un entretien de cadrage gratuit. Dites-moi ce qui vous pèse le plus : nous regardons ensemble ce que vous voulez déléguer, et je vous propose un forfait avec la liste de ce qui sera fait chaque mois. Vous comparez ensuite à ce que vous valent vos soirées et vos dimanches.
+**1. Combien ça coûte ?**
+Tout commence par un audit complet, à partir de 1 200 € HT en forfait unique. Les offres démarrent ensuite à 550 € HT par mois pour l'Essentiel, 800 € HT pour le Conseil et 1 200 € HT pour le Pilotage. Le tarif définitif est établi sur devis, à l'issue de l'audit, selon les priorités retenues, la taille de l'établissement, son nombre de salariés et son chiffre d'affaires.
 
-**Faut-il s'engager sur une durée ?**
-Oui. Chaque forfait comporte un engagement minimum (3 ou 6 mois) et un préavis de résiliation (30, 60 ou 90 jours), indiqués avec les tarifs. Cela me permet de réserver le temps nécessaire pour vous et d'organiser mon travail.
+**2. Pourquoi commencer par un audit ?**
+Parce qu'on ne corrige bien que ce qu'on a compris. L'audit examine votre établissement domaine par domaine, fixe les priorités et recommande l'offre la plus adaptée. Vous repartez avec une synthèse claire, des priorités classées et un plan d'action, et vous restez libre de choisir votre offre.
+L'audit n'est ni un audit comptable, ni un audit juridique, ni un audit d'hygiène ou de sécurité.
 
-**Travaillez-vous avec mon expert-comptable ?**
-Oui, c'est même l'idéal. Je collecte, trie, classe et contrôle vos pièces, puis je les lui transmets chaque mois. La tenue de votre comptabilité et vos comptes annuels restent de son ressort.
+**3. Quelle offre est faite pour moi ?**
+**Essentiel** si votre administratif déborde et que vous voulez le remettre à jour, puis le garder. **Conseil** si vous voulez agir sur un ou deux points clés : votre offre, votre visibilité et votre remplissage, votre équipe ou votre rentabilité. **Pilotage** si votre administratif est à jour et que vous voulez décider régulièrement à partir de chiffres fiables. L'audit vous recommande l'offre la plus adaptée.
 
-**Faites-vous les bulletins de paie ?**
+**4. Faut-il s'engager sur une durée ?**
+L'audit complet est un forfait unique, sans engagement. Les offres comportent un engagement minimum : 3 mois pour l'Essentiel et le Conseil sur 1 point, 5 à 6 mois pour le Conseil sur 2 points, 6 mois pour le Pilotage. Les conditions de résiliation figurent dans le devis, puis dans le contrat.
+
+**5. Travaillez-vous avec mon expert-comptable ?**
+Oui, c'est même l'idéal. Je collecte, trie, classe et contrôle vos pièces, puis je les lui transmets chaque mois, et je vous explique simplement vos chiffres. La tenue de votre comptabilité, les déclarations, les comptes annuels et l'analyse financière certifiée restent de son ressort.
+
+**6. Faites-vous les bulletins de paie ?**
 Non. L'édition des bulletins de paie est une activité réglementée. Je prépare et je transmets les éléments variables à votre cabinet de paie ou à votre expert-comptable.
 
-**Comment travaillez-vous à distance ?**
-Par écrit et avec vos outils en ligne : messagerie, partage de documents, logiciels de réservation, de caisse ou de gestion. Des visites sur place sont possibles ponctuellement. L'accueil téléphonique en direct de vos clients reste assuré par votre établissement.
+**7. Travaillez-vous sur place ou à distance ?**
+Les deux. L'audit se fait sur le terrain. L'accompagnement se fait ensuite à distance, par écrit et avec vos outils en ligne, avec des visites sur place dont le rythme est fixé par l'audit. Les visites sont incluses dans un rayon de 1 h de trajet autour de Saint-Brieuc ; au-delà, au cas par cas.
 
-**Avec quels logiciels travaillez-vous ?**
+**8. Avec quels logiciels travaillez-vous ?**
 Je maîtrise notamment VEGA, TheFork Manager et Pointex. Pour les autres outils que vous utilisez, je les prends en main selon vos besoins.
 
-**Qui paie le matériel d'archivage ?**
-L'achat du matériel nécessaire à l'archivage et au classement de vos dossiers est à votre charge, et ce matériel reste votre propriété. Le temps passé à récupérer, scanner, trier et classer vos documents est inclus dans votre formule.
+**9. Qui paie le matériel d'archivage ?**
+L'achat du matériel nécessaire à l'archivage et au classement de vos dossiers est à votre charge, et ce matériel reste votre propriété. Le temps passé à récupérer, trier et classer vos documents est compris dans l'offre.
 
-**Faites-vous de la communication sur les réseaux sociaux ?**
-Je pose un socle de visibilité : Google Business Profile, Facebook et Instagram, une publication par semaine, des réponses aux avis et messages sous 48 h. Pour une stratégie plus poussée, je vous oriente vers un community manager.
+**10. Faites-vous de la communication sur les réseaux sociaux ?**
+Dans l'offre Conseil, le point « Visibilité et remplissage » pose un socle : présence en ligne, vente directe, plateformes et stratégie de remplissage. Il ne comprend ni création de photos ou de vidéos, ni référencement (SEO). Des campagnes de publicité payante sont possibles avec votre accord. Pour un community management avancé, je vous oriente vers un prestataire partenaire.
 
 ---
+
+## ONGLET CONTACT
+
+Parlez-moi de votre établissement et de ce qui vous pèse le plus. Je vous recontacte rapidement pour un premier échange et, si cela a du sens, la préparation de votre audit.
 
 ## Coordonnées (bouton « Prenons rendez-vous »)
 
 - Téléphone : 06 25 94 89 68
 - E-mail : contact@bys-admin.fr
 
+---
+
 ## Décisions validées
 
-- Aucun volume horaire affiché sur le site (phrase « Le volume indiqué… » retirée du bloc 5 Forfaits).
-- On conserve « HT » et la mention « TVA non applicable, article 293 B du CGI ».
+- Aucun volume horaire affiché sur le site : chaque offre se vend au résultat.
+- On conserve « HT ». La mention « TVA non applicable, article 293 B du CGI » figure dans le bloc Tarifs de la page Forfaits (et dans les CGV).
+- Plus de préavis affichés : « les conditions de résiliation figurent dans le devis, puis dans le contrat ».
+- Le mot « gratuit » n'est plus associé au premier échange.
+- Non affichés sur le site, gardés pour les échanges en direct avec les dirigeants :
+  - la formation interne des équipes à la carte (demi-journée en salle 350 €, journée 600 €, suivi hygiène 200 €, organisation de la formation hygiène obligatoire 90 €) ;
+  - les tarifs détaillés de la publicité payante (250 € HT de mise en place, 100 € HT par mois de suivi, 50 € HT de bilan).
+- Non mis en avant (documents internes) : les TPE hors HORECA, la condition « pas de dirigeant à la vision uniquement financière », les points à consolider du périmètre.
+- CGV : articles 1, 2 et 9 ajustés à l'activité de conseil (APE 7022Z), à l'audit sans engagement et aux accompagnements avec durée minimum. L'article 2 cite encore la formation interne non certifiante, pour qu'elle reste couverte si elle est proposée en direct.
 
 ## Points en suspens
 
-- Aucun : contenu complet, en attente du feu vert pour générer.
+- Aucun.

@@ -153,7 +153,7 @@ rdv.innerHTML = `
     <button class="rdv__fermer" type="button" aria-label="Fermer">×</button>
     <img class="rdv__logo" src="assets/img/logo-bys.png" alt="BYS – By Your Side">
     <h2 id="rdv-titre">Prenons rendez-vous</h2>
-    <p class="rdv__texte">Un échange de cadrage gratuit pour identifier ensemble ce qui vous pèse le plus.</p>
+    <p class="rdv__texte">Un premier échange pour identifier ensemble ce qui vous pèse le plus.</p>
     <a class="carte-contact" href="tel:${CONTACT.telephoneLien}">
       <span class="picto" aria-hidden="true">${icone.tel}</span>
       <span><small>Téléphone</small><span>${CONTACT.telephoneAffiche}</span></span>
