@@ -42,7 +42,7 @@ Le portrait de la page À propos est `assets/img/portrait-camille.webp` : pour l
 
 ## Modifier le téléphone ou l'e-mail
 
-Rechercher `06 25 94 89 68` (et `+33625948968` pour les liens d'appel) ainsi que `contact@bys-admin.fr` dans tous les fichiers HTML, et dans le bloc `CONTACT` en haut de `assets/js/main.js` (message affiché si l'envoi du formulaire échoue).
+Rechercher `06 25 94 89 68` (et `+33625948968` pour les liens d'appel) ainsi que `contact@bys-admin.fr` dans tous les fichiers HTML, et l’e-mail dans le bloc `CONTACT` en haut de `assets/js/main.js` (message affiché si l’envoi du formulaire échoue).
 
 ## Ajouter une section au fil d'Ariane
 

@@ -3,12 +3,11 @@
    - Bandeau : état au défilement + menu mobile
    - Fil d'Ariane latéral construit à partir des éléments [data-fil]
    - Apparitions douces au défilement
+   - Envoi du formulaire de contact (page Contact)
    ========================================================================== */
 
-/* Coordonnées (message d'erreur du formulaire de contact) */
+/* E-mail affiché si l'envoi du formulaire de contact échoue */
 const CONTACT = {
-  telephoneAffiche: '06 25 94 89 68',
-  telephoneLien: '+33625948968',
   email: 'contact@bys-admin.fr',
 };
 
