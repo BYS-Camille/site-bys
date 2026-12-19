@@ -606,7 +606,7 @@ h1, h2, h3, h4 { margin: 0; font-weight: 300; line-height: 1.15; }
 }
 .hero__media:has(img) { inset: 0; border: 0; padding: 0; }
 .hero__media img { object-position: 65% center; }
-.hero__media img.hero__media-haut { object-position: 60% 0%; }
+.hero__media img.hero__media-haut { object-position: 55% 80%; }
 @media (min-width: 961px) {
   /* Photo en pleine largeur : voile estompé de gauche à droite, le texte reste lisible */
   .hero:has(.hero__media img)::before {
