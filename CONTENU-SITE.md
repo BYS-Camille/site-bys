@@ -1,14 +1,14 @@
 # Contenu du site BYS
 
-> Fichier de travail : tous les textes validés du site, page par page. Mis à jour en décembre 2026 avec le nouveau positionnement (conseil et pilotage) et les nouvelles offres (audit, puis Essentiel, Conseil ou Pilotage).
+> Fichier de travail : tous les textes validés du site, page par page. Mis à jour en décembre 2026 avec le nouveau positionnement (conseil et pilotage) et les nouvelles offres (premier échange gratuit, audit, puis Essentiel, Conseil ou Pilotage).
 >
 > Documents de référence : « BYS - Positionnement Promesse Personas - Dec 26 », « BYS - Forfaits Vitrine - V2 - Dec 26 », « BYS - Perimetre intervention - Dec 26 ».
 
 ## Décisions de structure
 
 - Plusieurs pages séparées : Accueil, Forfaits, À propos, FAQ, Contact, Mentions légales, CGV.
-- Bandeau en haut sur chaque page : Accueil · Forfaits · À propos · FAQ + bouton « Prenons rendez-vous » (mis en avant).
-- Bouton « Prenons rendez-vous » → téléphone + e-mail + formulaire. Texte : « Un premier échange pour identifier ensemble ce qui vous pèse le plus. »
+- Bandeau en haut sur chaque page : Accueil · Forfaits · À propos · FAQ · Contact + bouton « Prenons rendez-vous » (mis en avant).
+- Tous les boutons « Prenons rendez-vous » mènent à la page Contact (plus de fenêtre qui s'ouvre).
 - Sur chaque page : fil d'Ariane latéral qui suit les blocs au défilement.
 - Style : bleu ardoise, Avenir, accents or, dans le respect de la charte.
 
@@ -121,8 +121,8 @@ Deux cadres :
 
 **Ma méthode — Tout commence par un échange.**
 
-1. Vous rencontrer : votre parcours, votre vision, vos attentes
-2. Observer l'établissement, domaine par domaine
+1. Faire connaissance : un premier échange gratuit, par téléphone ou sur place
+2. L'audit : vous rencontrer et observer l'établissement, domaine par domaine
 3. Poser le diagnostic : points forts, difficultés, causes
 4. Restituer : priorités, plan d'action et offre recommandée
 
@@ -185,7 +185,7 @@ Consigne : dernière ligne sur fond bleu nuit, y compris au survol ; tarifs en i
 
 **Titre** : L'audit complet — à partir de 1 200 € HT, sur devis
 
-À l'issue de l'audit, vous repartez avec une vision claire de votre situation, des priorités classées et un plan d'action. Vous restez libre de choisir votre offre. Le prix s'adapte à la taille de l'établissement et à son nombre de salariés.
+À l'issue de l'audit, vous repartez avec une vision claire de votre situation, des priorités classées et un plan d'action. Vous restez libre de choisir votre offre. Le prix de l'audit est établi sur devis, après notre premier échange, selon la taille de l'établissement, son nombre de salariés et son chiffre d'affaires.
 
 **Le déroulé**
 1. **Le dirigeant** : votre parcours, votre vision, votre relation à l'équipe, aux clients et aux chiffres, vos attentes
@@ -273,7 +273,7 @@ Je ne vends pas des heures. Ce qui est vendu est un résultat — des dossiers �
 ### Bloc 6 — Engagement et conditions
 
 **Tarifs**
-Tarifs de départ indicatifs, hors taxes. Le tarif définitif est établi sur devis, à l'issue de l'audit, selon les priorités retenues, la taille de l'établissement, son nombre de salariés et son chiffre d'affaires. L'audit et les accompagnements en dépendent.
+Tarifs de départ indicatifs, hors taxes. Le premier échange est gratuit. Le tarif définitif est établi sur devis, selon la taille de l'établissement, son nombre de salariés et son chiffre d'affaires : après le premier échange pour l'audit, à l'issue de l'audit pour les offres, en tenant compte des priorités retenues.
 
 TVA non applicable, article 293 B du Code général des impôts.
 
@@ -282,7 +282,7 @@ Chaque offre est conclue pour une durée minimum. Le premier échange et l'audit
 
 | Offre | Engagement minimum | Facturation minimale engagée (HT) |
 |---|---|---|
-| Audit complet | Aucun | 1 200 € |
+| Audit complet | Aucun | à partir de 1 200 € |
 | Remise à plat (si nécessaire) | Aucun | à partir de 900 € |
 | Essentiel | 3 mois | 1 650 € |
 | Conseil (1 point) | 3 mois | 2 400 € |
@@ -389,9 +389,10 @@ C'est avec cette ambition que j'ai créé BYS : accompagner les professionnels d
 ### Questions fréquentes
 
 **1. Combien ça coûte ?**
-Le premier échange est gratuit. L'audit complet démarre à partir de 1 200 € HT, sur devis selon la taille de l'établissement, son nombre de salariés et son chiffre d'affaires. Les offres démarrent ensuite à 550 € HT par mois pour l'Essentiel, 800 € HT pour le Conseil et 1 200 € HT pour le Pilotage. Le tarif définitif est établi sur devis, à l'issue de l'audit, selon les priorités retenues, la taille de l'établissement, son nombre de salariés et son chiffre d'affaires.
+Le premier échange est gratuit. L'audit complet démarre à partir de 1 200 € HT, sur devis selon la taille de l'établissement, son nombre de salariés et son chiffre d'affaires. Les offres démarrent ensuite à 550 € HT par mois pour l'Essentiel, 800 € HT pour le Conseil et 1 200 € HT pour le Pilotage. Leur tarif définitif est établi sur devis, à l'issue de l'audit, selon les priorités retenues, la taille de l'établissement, son nombre de salariés et son chiffre d'affaires.
 
 **2. Pourquoi passer par un audit ?**
+Avant tout, un premier échange gratuit, par téléphone ou sur place selon la distance, nous permet de faire connaissance. Si cela a du sens, je vous propose ensuite l'audit.
 Parce qu'on ne corrige bien que ce qu'on a compris. L'audit examine votre établissement domaine par domaine, fixe les priorités et recommande l'offre la plus adaptée. Vous repartez avec une synthèse claire, des priorités classées et un plan d'action, et vous restez libre de choisir votre offre.
 L'audit n'est ni un audit comptable, ni un audit juridique, ni un audit d'hygiène ou de sécurité.
 
@@ -423,12 +424,29 @@ Dans l'offre Conseil, le point « Visibilité et remplissage » pose un socle : 
 
 ## ONGLET CONTACT
 
+Page d'arrivée de tous les boutons « Prenons rendez-vous ».
+
+### Bloc 1 — Ouverture
+- Image de fond : `assets/img/vitrine-salle.webp`
+- **Titre** : Parlons de votre établissement
+
+### Bloc 2 — Formulaire de contact
+
+**Titre** : Écrivez-moi
+
 Parlez-moi de votre établissement et de ce qui vous pèse le plus. Je vous recontacte rapidement pour un premier échange et, si cela a du sens, la préparation de votre audit.
 
-## Coordonnées (bouton « Prenons rendez-vous »)
+Formulaire : nom, prénom, entreprise, ville, e-mail, téléphone (obligatoires) et commentaire. Les demandes sont enregistrées dans le tableau Notion « Prospects & clients ».
 
+**À côté du formulaire — Vous préférez en direct ?**
 - Téléphone : 06 25 94 89 68
 - E-mail : contact@bys-admin.fr
+- Saint-Brieuc · Côtes-d'Armor · Bretagne
+
+**Et ensuite ?**
+1. **Je vous rappelle** pour un premier échange gratuit et sans engagement, par téléphone ou sur place selon la distance.
+2. **Nous faisons connaissance** : votre établissement, ce qui vous pèse le plus, et ma façon de travailler.
+3. **Si cela a du sens**, je vous propose l'audit pour poser les priorités.
 
 ---
 
@@ -437,7 +455,8 @@ Parlez-moi de votre établissement et de ce qui vous pèse le plus. Je vous reco
 - Aucun volume horaire affiché sur le site : chaque offre se vend au résultat.
 - On conserve « HT ». La mention « TVA non applicable, article 293 B du CGI » figure dans le bloc Tarifs de la page Forfaits (et dans les CGV).
 - Plus de préavis affichés : « les conditions de résiliation figurent dans le devis, puis dans le contrat ».
-- Le mot « gratuit » n'est plus associé au premier échange.
+- Le premier échange est gratuit et sans engagement, par téléphone ou sur place selon la distance, pour faire connaissance. L'audit vient ensuite, si cela a du sens.
+- L'audit n'est pas un forfait unique : à partir de 1 200 € HT, sur devis selon la taille de l'établissement, son nombre de salariés et son chiffre d'affaires.
 - Non affichés sur le site, gardés pour les échanges en direct avec les dirigeants :
   - la formation interne des équipes à la carte (demi-journée en salle 350 €, journée 600 €, suivi hygiène 200 €, organisation de la formation hygiène obligatoire 90 €) ;
   - les tarifs détaillés de la publicité payante (250 € HT de mise en place, 100 € HT par mois de suivi, 50 € HT de bilan).
