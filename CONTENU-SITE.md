@@ -119,7 +119,7 @@ Deux cadres :
 | La proximité | Basée à Saint-Brieuc. Visites sur place dans un rayon de 1 h de trajet, au-delà au cas par cas. |
 | La présence | Un accompagnement sur le terrain, et non une plateforme que vous utilisez seul. Un interlocuteur qui connaît votre dossier. |
 
-**Ma méthode — Tout commence par un audit.**
+**Ma méthode — Tout commence par un échange.**
 
 1. Vous rencontrer : votre parcours, votre vision, vos attentes
 2. Observer l'établissement, domaine par domaine
@@ -139,11 +139,11 @@ Les relevés bancaires ne sont consultables qu'avec votre accord, en lecture seu
 
 **Titre** : Un audit, trois offres, des prix de départ affichés.
 
-Tout commence par un audit complet, qui fixe les priorités et recommande l'offre la plus adaptée. Le tarif définitif est établi sur devis, selon la taille de l'établissement, son nombre de salariés et son chiffre d'affaires.
+Tout commence par un premier échange gratuit pour faire connaissance. Vient ensuite l'audit complet, qui fixe les priorités et recommande l'offre la plus adaptée. Le tarif définitif est établi sur devis, selon la taille de l'établissement, son nombre de salariés et son chiffre d'affaires.
 
 | Offre | Texte | À partir de |
 |---|---|---|
-| Audit complet | Le point d'entrée : une vision claire de votre situation, des priorités classées et un plan d'action. | 1 200 € HT, forfait unique |
+| Audit complet | Le point d'entrée : une vision claire de votre situation, des priorités classées et un plan d'action. | à partir de 1 200 € HT, sur devis |
 | Essentiel | Un administratif à jour, des habitudes qui durent. | 550 € HT / mois |
 | Conseil | Approfondir ce qui compte le plus, puis le mettre en place. | 800 € HT / mois |
 | Pilotage | Garder le contrôle dans la durée. | 1 200 € HT / mois |
@@ -162,11 +162,11 @@ Tout commence par un audit complet, qui fixe les priorités et recommande l'offr
 
 ### Bloc 2 — Les offres en un coup d'œil
 
-Tout commence par un audit complet. Il permet de comprendre la situation de votre établissement, de fixer les priorités et de recommander l'offre la plus adaptée. Vous choisissez ensuite votre offre : Essentiel, Conseil ou Pilotage.
+Tout commence par un premier échange, gratuit et sans engagement, par téléphone ou sur place selon la distance, pour faire connaissance. Si cela a du sens, vient ensuite l'audit complet. Il permet de comprendre la situation de votre établissement, de fixer les priorités et de recommander l'offre la plus adaptée. Vous choisissez ensuite votre offre : Essentiel, Conseil ou Pilotage.
 
 Chaque offre se vend au résultat : vous voyez ce qui est traité et ce que vous recevez, jamais un nombre d'heures.
 
-**Point d'entrée** : Audit complet : à partir de 1 200 € HT, forfait unique, facturé à part des offres. [Lien : Le détail de l'audit]
+**Point d'entrée** : Premier échange gratuit, puis audit complet : à partir de 1 200 € HT, sur devis, facturé à part des offres. [Lien : Le détail de l'audit]
 
 | Repère | Essentiel | Conseil | Pilotage |
 |---|---|---|---|
@@ -183,7 +183,7 @@ Consigne : dernière ligne sur fond bleu nuit, y compris au survol ; tarifs en i
 
 ### Bloc 3 — L'audit complet
 
-**Titre** : L'audit complet — à partir de 1 200 € HT, forfait unique
+**Titre** : L'audit complet — à partir de 1 200 € HT, sur devis
 
 À l'issue de l'audit, vous repartez avec une vision claire de votre situation, des priorités classées et un plan d'action. Vous restez libre de choisir votre offre. Le prix s'adapte à la taille de l'établissement et à son nombre de salariés.
 
@@ -278,7 +278,7 @@ Tarifs de départ indicatifs, hors taxes. Le tarif définitif est établi sur de
 TVA non applicable, article 293 B du Code général des impôts.
 
 **Engagement**
-Chaque offre est conclue pour une durée minimum. L'audit complet est un forfait unique, sans engagement. Les conditions de résiliation figurent dans le devis, puis dans le contrat.
+Chaque offre est conclue pour une durée minimum. Le premier échange et l'audit complet sont sans engagement. Les conditions de résiliation figurent dans le devis, puis dans le contrat.
 
 | Offre | Engagement minimum | Facturation minimale engagée (HT) |
 |---|---|---|
@@ -343,7 +343,7 @@ Ma conviction est simple : un établissement ne se développe pas uniquement gr�
 
 C'est avec cette ambition que j'ai créé BYS : accompagner les professionnels de l'hôtellerie-restauration dans l'analyse de leur activité, l'optimisation de leur performance et la construction d'un développement durable et rentable.
 
-**Mon rôle : vous apporter un regard extérieur, éclairer vos décisions et vous accompagner dans leur mise en œuvre.**
+**Je m’appelle Camille et mon rôle, c’est de vous apporter un regard extérieur, d’éclairer vos décisions et de vous accompagner dans leur mise en œuvre.**
 
 ### Bloc 3 — Vous vous reconnaissez ?
 
@@ -355,15 +355,17 @@ C'est avec cette ambition que j'ai créé BYS : accompagner les professionnels d
 
 ### Bloc 4 — Ma méthode
 
-**Titre** : Tout commence par un audit.
+**Titre** : Tout commence par un échange.
 
-Étape 1 — Vous rencontrer. Tout commence par vous : votre parcours, votre vision, votre relation à l'équipe, aux clients et aux chiffres, vos attentes. L'objectif est de partir de ce qui vous pose réellement problème.
+Étape 1 — Faire connaissance. Un premier échange gratuit et sans engagement, par téléphone ou sur place selon la distance. Si cela a du sens, je vous propose ensuite l'audit.
 
-Étape 2 — Observer l'établissement. Sur place, j'observe et j'analyse domaine par domaine : concept et positionnement, administratif et process, achats et stocks, équipe, ventes et visibilité, marges et finances.
+Étape 2 — Vous rencontrer. L'audit commence par vous : votre parcours, votre vision, votre relation à l'équipe, aux clients et aux chiffres, vos attentes. L'objectif est de partir de ce qui vous pose réellement problème.
 
-Étape 3 — Poser le diagnostic. Je fais ressortir les points forts, les difficultés et leurs causes probables. Je vous restitue une synthèse claire, compréhensible sans connaissances comptables, des priorités classées et un plan d'action.
+Étape 3 — Observer l'établissement. Sur place, j'observe et j'analyse domaine par domaine : concept et positionnement, administratif et process, achats et stocks, équipe, ventes et visibilité, marges et finances.
 
-Étape 4 — Vous accompagner. Vous choisissez ensuite votre offre : Essentiel pour remettre l'administratif à jour, Conseil pour approfondir un ou deux points clés, Pilotage pour garder le contrôle dans la durée. Vous décidez, je vous éclaire et je vous accompagne.
+Étape 4 — Poser le diagnostic. Je fais ressortir les points forts, les difficultés et leurs causes probables. Je vous restitue une synthèse claire, compréhensible sans connaissances comptables, des priorités classées et un plan d'action.
+
+Étape 5 — Vous accompagner. Vous choisissez ensuite votre offre : Essentiel pour remettre l'administratif à jour, Conseil pour approfondir un ou deux points clés, Pilotage pour garder le contrôle dans la durée. Vous décidez, je vous éclaire et je vous accompagne.
 
 ### Bloc 5 — Ce à quoi je m'engage
 - **Un interlocuteur unique.** Vous ne réexpliquez jamais votre dossier.
@@ -387,9 +389,9 @@ C'est avec cette ambition que j'ai créé BYS : accompagner les professionnels d
 ### Questions fréquentes
 
 **1. Combien ça coûte ?**
-Tout commence par un audit complet, à partir de 1 200 € HT en forfait unique. Les offres démarrent ensuite à 550 € HT par mois pour l'Essentiel, 800 € HT pour le Conseil et 1 200 € HT pour le Pilotage. Le tarif définitif est établi sur devis, à l'issue de l'audit, selon les priorités retenues, la taille de l'établissement, son nombre de salariés et son chiffre d'affaires.
+Le premier échange est gratuit. L'audit complet démarre à partir de 1 200 € HT, sur devis selon la taille de l'établissement, son nombre de salariés et son chiffre d'affaires. Les offres démarrent ensuite à 550 € HT par mois pour l'Essentiel, 800 € HT pour le Conseil et 1 200 € HT pour le Pilotage. Le tarif définitif est établi sur devis, à l'issue de l'audit, selon les priorités retenues, la taille de l'établissement, son nombre de salariés et son chiffre d'affaires.
 
-**2. Pourquoi commencer par un audit ?**
+**2. Pourquoi passer par un audit ?**
 Parce qu'on ne corrige bien que ce qu'on a compris. L'audit examine votre établissement domaine par domaine, fixe les priorités et recommande l'offre la plus adaptée. Vous repartez avec une synthèse claire, des priorités classées et un plan d'action, et vous restez libre de choisir votre offre.
 L'audit n'est ni un audit comptable, ni un audit juridique, ni un audit d'hygiène ou de sécurité.
 
@@ -397,7 +399,7 @@ L'audit n'est ni un audit comptable, ni un audit juridique, ni un audit d'hygiè
 **Essentiel** si votre administratif déborde et que vous voulez le remettre à jour, puis le garder. **Conseil** si vous voulez agir sur un ou deux points clés : votre offre, votre visibilité et votre remplissage, votre équipe ou votre rentabilité. **Pilotage** si votre administratif est à jour et que vous voulez décider régulièrement à partir de chiffres fiables. L'audit vous recommande l'offre la plus adaptée.
 
 **4. Faut-il s'engager sur une durée ?**
-L'audit complet est un forfait unique, sans engagement. Les offres comportent un engagement minimum : 3 mois pour l'Essentiel et le Conseil sur 1 point, 5 à 6 mois pour le Conseil sur 2 points, 6 mois pour le Pilotage. Les conditions de résiliation figurent dans le devis, puis dans le contrat.
+Le premier échange et l'audit complet sont sans engagement. Les offres comportent un engagement minimum : 3 mois pour l'Essentiel et le Conseil sur 1 point, 5 à 6 mois pour le Conseil sur 2 points, 6 mois pour le Pilotage. Les conditions de résiliation figurent dans le devis, puis dans le contrat.
 
 **5. Travaillez-vous avec mon expert-comptable ?**
 Oui, c'est même l'idéal. Je collecte, trie, classe et contrôle vos pièces, puis je les lui transmets chaque mois, et je vous explique simplement vos chiffres. La tenue de votre comptabilité, les déclarations, les comptes annuels et l'analyse financière certifiée restent de son ressort.
