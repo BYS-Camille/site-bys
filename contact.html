@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=6">
+  <link rel="stylesheet" href="assets/css/style.css?v=7">
 </head>
 <body>
   <a class="lien-evitement" href="#contenu">Aller au contenu</a>
@@ -28,6 +28,7 @@
           <li><a href="forfaits.html">Forfaits</a></li>
           <li><a href="a-propos.html">À propos</a></li>
           <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
         </ul>
       </nav>
       <a class="bouton bouton-rdv" href="#contact" data-rdv>Prenons rendez-vous
@@ -39,11 +40,26 @@
 
   <main id="contenu">
 
+    <!-- ===================== OUVERTURE ===================== -->
+    <section class="hero hero--court" id="ouverture" data-fil="Contact">
+      <!-- IMAGE : photo de fond de la page Contact (décorative, d'où le alt vide) -->
+      <div class="hero__media emplacement-image" data-libelle="Image de fond · Contact">
+        <img src="assets/img/vitrine-salle.webp" alt="" fetchpriority="high">
+      </div>
+      <div class="conteneur">
+        <div class="hero__contenu">
+          <p class="eyebrow revele">Contact</p>
+          <h1 class="titre-1 revele revele-d1">Parlons de <em>votre établissement</em></h1>
+        </div>
+      </div>
+    </section>
+
     <!-- ===================== FORMULAIRE DE CONTACT ===================== -->
     <section class="section section--clair" id="formulaire" data-fil="Formulaire de contact">
-      <div class="conteneur conteneur--etroit">
-        <p class="eyebrow">Contact</p>
-        <h1 class="titre-1" style="font-size: clamp(2rem, 4.2vw, 3rem);">Écrivez-moi</h1>
+      <div class="conteneur">
+        <div class="contact-page">
+        <div class="contact-page__formulaire">
+        <h2 class="titre-2">Écrivez-<em>moi</em></h2>
         <hr class="filet">
         <p class="contact__intro">Parlez-moi de votre établissement et de ce qui vous pèse le plus. Je vous recontacte rapidement pour un premier échange et, si cela a du sens, la préparation de votre audit.</p>
 
@@ -98,6 +114,29 @@
           </button>
           <p class="formulaire__message" role="status" aria-live="polite"></p>
         </form>
+        </div>
+
+        <!-- Colonne d'à côté : coordonnées directes et déroulé -->
+        <aside class="contact-page__cote" aria-label="Autres moyens de me joindre">
+          <p class="sous-titre">Vous préférez en direct ?</p>
+          <a class="carte-contact" href="tel:+33625948968">
+            <span class="picto" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg></span>
+            <span><small>Téléphone</small><span>06 25 94 89 68</span></span>
+          </a>
+          <a class="carte-contact" href="mailto:contact@bys-admin.fr">
+            <span class="picto" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 7l9 6 9-6"/></svg></span>
+            <span><small>E-mail</small><span>contact@bys-admin.fr</span></span>
+          </a>
+          <p class="contact-page__lieu">Saint-Brieuc · Côtes-d’Armor · Bretagne</p>
+
+          <p class="sous-titre">Et ensuite ?</p>
+          <ol class="contact-etapes">
+            <li><strong>Je vous rappelle</strong> pour un premier échange, sans engagement.</li>
+            <li><strong>Nous faisons le point</strong> sur votre établissement et ce qui vous pèse le plus.</li>
+            <li><strong>Si cela a du sens</strong>, je vous propose l’audit pour poser les priorités.</li>
+          </ol>
+        </aside>
+        </div>
       </div>
     </section>
 
