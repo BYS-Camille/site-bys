@@ -2,11 +2,10 @@
    BYS – By Your Side · Script commun
    - Bandeau : état au défilement + menu mobile
    - Fil d'Ariane latéral construit à partir des éléments [data-fil]
-   - Fenêtre « Prenons rendez-vous » (téléphone + e-mail)
    - Apparitions douces au défilement
    ========================================================================== */
 
-/* Coordonnées affichées dans la fenêtre « Prenons rendez-vous » */
+/* Coordonnées (message d'erreur du formulaire de contact) */
 const CONTACT = {
   telephoneAffiche: '06 25 94 89 68',
   telephoneLien: '+33625948968',
@@ -138,46 +137,6 @@ if (location.hash) {
   const cible = document.querySelector(location.hash);
   if (cible && cible.tagName === 'DETAILS') cible.open = true;
 }
-
-/* ---------- Fenêtre « Prenons rendez-vous » ---------- */
-const icone = {
-  tel: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A16 16 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg>',
-  mail: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="M3 7l9 6 9-6"/></svg>',
-};
-
-const rdv = document.createElement('dialog');
-rdv.className = 'rdv';
-rdv.setAttribute('aria-labelledby', 'rdv-titre');
-rdv.innerHTML = `
-  <div class="rdv__interieur">
-    <button class="rdv__fermer" type="button" aria-label="Fermer">×</button>
-    <img class="rdv__logo" src="assets/img/logo-bys.png" alt="BYS – By Your Side">
-    <h2 id="rdv-titre">Prenons rendez-vous</h2>
-    <p class="rdv__texte">Un premier échange gratuit pour faire connaissance et identifier ensemble ce qui vous pèse le plus.</p>
-    <a class="carte-contact" href="tel:${CONTACT.telephoneLien}">
-      <span class="picto" aria-hidden="true">${icone.tel}</span>
-      <span><small>Téléphone</small><span>${CONTACT.telephoneAffiche}</span></span>
-    </a>
-    <a class="carte-contact" href="mailto:${CONTACT.email}">
-      <span class="picto" aria-hidden="true">${icone.mail}</span>
-      <span><small>E-mail</small><span>${CONTACT.email}</span></span>
-    </a>
-    <a class="bouton rdv__formulaire" href="contact.html">Écrire un message</a>
-    <p class="rdv__lieu">Saint-Brieuc · Côtes-d’Armor · Bretagne</p>
-  </div>`;
-document.body.appendChild(rdv);
-
-document.querySelectorAll('[data-rdv]').forEach((bouton) =>
-  bouton.addEventListener('click', (e) => {
-    if (typeof rdv.showModal !== 'function') return; // repli : lien vers le pied de page
-    e.preventDefault();
-    rdv.showModal();
-  })
-);
-rdv.querySelector('.rdv__fermer').addEventListener('click', () => rdv.close());
-rdv.addEventListener('click', (e) => {
-  if (e.target === rdv) rdv.close(); // clic sur le fond
-});
 
 /* ---------- Apparitions au défilement ---------- */
 const aReveler = document.querySelectorAll('.revele');
